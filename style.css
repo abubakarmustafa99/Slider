@@ -1,0 +1,183 @@
+*{
+     color: white;
+     box-sizing: border-box;
+}
+body{
+    background-color: #262626;
+    padding: 30px 30px;
+}
+
+/* Main Card */
+.main-card{
+     display: flex;
+    flex-direction: row;
+}
+.main-card .digital-ocean{
+    width: 300px !important;
+    height: 300px;
+    padding: 1.5rem;
+    margin-top: 4.5rem;
+    margin-right: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    border: 4px solid transparent;
+    border-radius: 12px;
+    background: linear-gradient(#000000) padding-box, 
+    linear-gradient(130deg, #ff7a18, #af002d 41.07%, #319197 76.05%) border-box;
+    
+}
+
+/* Main Card Heading */
+
+.digital-ocean h1{
+    font-size: 33px;
+    padding-right: 1.5rem;
+    font-family: Blanco, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+    font-weight: 700;
+   line-height: 2.5rem;
+   margin: 0;
+   padding-bottom: 1.5rem;
+}
+
+.digital-ocean p{
+    font-family: Blanco, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+    margin: 5px;
+}
+.digital-ocean p a{
+    text-decoration: none;
+    color: #0089c7;
+}
+.digital-ocean p a:hover{
+    color: #00567d;
+}
+
+
+/* Card Styling */
+.mini-card {
+    display: flex;
+    flex-direction: row;
+    overflow-x:scroll;
+    overflow-y: hidden;
+   scroll-snap-type:x mandatory;
+    /* gap: -20px; */
+    padding: 80px 40px 0%;
+    
+    perspective: 1200px;
+}
+/* Scroll Bar Properties */
+.mini-card::-webkit-scrollbar{
+    width: 10px;
+    height: 10px;
+   
+}
+.mini-card::-webkit-scrollbar-track{
+     box-shadow: inset 0 0 10px  #121016;
+       border-radius: 10px;
+  
+}
+
+.mini-card::-webkit-scrollbar-thumb{
+         background: #474646; 
+         border-radius: 6px;
+}
+
+.mini-card::-webkit-scrollbar-thumb:hover {
+  background: #919191;
+}
+
+
+/*  Card Styling */
+.mini-card .card{
+  margin-bottom: 30px;
+   margin-left: -80px;
+  flex: 0 0 280px;
+  width: 250px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  position: relative;
+  flex-wrap: nowrap;
+  padding: 1.3rem;
+  border-radius: 16px;
+  background: linear-gradient(85deg, #434343, #262626);
+  scroll-snap-align: center;
+   transition: transform 0.4s , margin 0.4s ease, box-shadow 0.4s ease;
+  /* transform-style: preserve-3d; */
+  transform-origin: top left; 
+
+}
+
+.card:hover {
+    transform: translate(-15px,-20px) rotate(3deg);
+  /* transform: rotateY(10deg) translateY(-10px) translateX(-80px); */
+  z-index: 5;
+   box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+ /* .slider article:hover ~ article .card1 {
+ transform: translateX(120px)  rotate(0deg);
+} */
+.card:hover ~ .card {
+  transform: translateX(70px) rotate(0deg);
+}
+
+.mini-card .card:first-child{
+    margin-left: 0; 
+}
+.mini-card .card{
+    background-color: inherit;
+}
+.card p{
+    font-size: .9rem;
+     margin: 0%;
+}
+.card p span{
+   color:  rgb(119, 119, 119);
+   font-size: .8rem;  
+}
+.card h2{
+    margin: 1rem 1.5rem 1rem 0;
+    padding-right: 2rem;
+}
+.card h2 a{
+  font-family: MD Primer Bold, Rubik, Lato, Lucida Grande, Lucida Sans Unicode, Tahoma, Sans-Serif;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.1rem;
+}
+
+/*  Mini Card Tags */
+.card .tags{
+    padding-right: 1.5rem;
+    padding-bottom: 1.5rem;
+}
+.card .tags a{
+    font-family: MD Primer Bold, Rubik, Lato, Lucida Grande, Lucida Sans Unicode, Tahoma, Sans-Serif;
+    text-transform: uppercase;
+    font-size: .7rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding-right: 6px;
+    color: rgb(255, 122, 24);
+    cursor: pointer;
+}
+   
+  /* Mini Card Profile */
+
+.card .profile{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: .8rem;
+    font-weight: 600;
+    font-family: Blanco, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji, Segoe UI Symbol;
+}
+
+.card .profile img{
+   border-radius: 50%;
+   width: 40px;
+   height: auto;
+   padding-right: 5px;
+}
